@@ -2,9 +2,9 @@
 document_id: university_physics_de:quellenverzeichnis
 series_id: university_physics_de:_index
 series_part: 327
-document_version: 0.1.1
+document_version: 0.1.2
 created: '2026-11-21'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis – Universität Physik
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -28,7 +28,7 @@ license: CC BY-NC-SA 4.0 International
 
 # Universität – Physik – Quellenverzeichnis {#quellenverzeichnis}
 
-Diese Übersicht enthält **329 unterschiedliche externe Webadressen** aus allen **323 Lektionsentwürfen**. Jede URL steht hier einmal; die betroffenen Lektionen werden verlinkt. Quellenangaben wurden mit dem Quellenstandard abgeglichen; historische Abrufnachweise stammen aus den Lektionsangaben oder aus dem ursprünglichen URL-Prüfregister. Eine URL allein belegt nicht jede fachliche Aussage; maßgeblich bleibt die jeweilige Originalfundstelle.
+Diese Übersicht enthält **331 unterschiedliche externe Webadressen** aus allen **323 Lektionsentwürfen** sowie der Einführung. Jede URL steht hier einmal; die betroffenen Lektionen werden verlinkt. Quellenangaben wurden mit dem Quellenstandard abgeglichen; historische Abrufnachweise stammen aus den Lektionsangaben oder aus dem ursprünglichen URL-Prüfregister. Eine URL allein belegt nicht jede fachliche Aussage; maßgeblich bleibt die jeweilige Originalfundstelle.
 
 ## Umfang und Benutzung {#S1}
 
@@ -37,10 +37,10 @@ Die Gruppierung folgt dem Modul der ersten Fundstelle; identische URLs, die in a
 ## M1 – Bachelor: Physikalische Grundlagen {#S2}
 
 - [KIT – Sicherheitshinweise im P1/P2-Praktikum](https://labs.physik.kit.edu/prakt-klass-physik-manuals/Security/) · Fundstelle: Z. 46–53, 328–334; Verwendet in: [M1-L6](30-M01-L06.md)
-- [OpenStax – University Physics Volume 1 §1.1 The Scope and Scale of Physics](https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics) · Fundstelle: Z. 22–31, 68–74; Verwendet in: [M1-L1](30-M01-L01.md), [M1-L3](30-M01-L03.md) · Zuletzt abgerufen: 2026-11-20
+- [OpenStax – University Physics Volume 1 §1.1 The Scope and Scale of Physics](https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics) · Fundstelle: Z. 22–31, 68–74; Verwendet in: [M1-L1](30-M01-L01.md), [M1-L3](30-M01-L03.md) · Zuletzt abgerufen: 2026-11-20 · Zusätzlich verwendet in: [Einführung](10-Introduction.md)
 - [OpenStax – University Physics Volume 1, 1.4 Dimensional Analysis](https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis) · Fundstelle: § 1.4, Learning Objectives und Darstellung der Basisdimensionen; Verwendet in: [M1-L2](30-M01-L02.md) · Zuletzt abgerufen: 2026-11-20
 - [OpenStax – University Physics Volume 1 §1.5 Estimates and Fermi Calculations](https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations) · Fundstelle: Z. 22–29, 46–58; Verwendet in: [M1-L3](30-M01-L03.md) · Zuletzt abgerufen: 2026-11-20
-- [OpenStax – University Physics Volume 1 §15.4 Pendulums](https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums) · Fundstelle: Z. 27–34, 40–59; Gl. 15.17–15.19; Verwendet in: [M1-L1](30-M01-L01.md), [M1-L6](30-M01-L06.md) · Zuletzt abgerufen: 2026-11-20
+- [OpenStax – University Physics Volume 1 §15.4 Pendulums](https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums) · Fundstelle: Z. 27–34, 40–59; Gl. 15.17–15.19; Verwendet in: [M1-L1](30-M01-L01.md), [M1-L6](30-M01-L06.md) · Zuletzt abgerufen: 2026-11-20 · Zusätzlich verwendet in: [Einführung](10-Introduction.md)
 - [OpenStax – University Physics Volume 1 §2.2 Coordinate Systems and Components of a Vector](https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector) · Fundstelle: Z. 26–31, 64–74; Gl. 2.14; Verwendet in: [M1-L4](30-M01-L04.md) · Zuletzt abgerufen: 2026-11-20
 - [OpenStax – University Physics Volume 1 Ch. 2 Introduction](https://openstax.org/books/university-physics-volume-1/pages/2-introduction) · Fundstelle: Z. 20–22; Verwendet in: [M1-L4](30-M01-L04.md) · Zuletzt abgerufen: 2026-11-20
 - [OpenStax – University Physics Volume 1 §3.2 Instantaneous Velocity and Speed](https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed) · Fundstelle: Z. 35–44, 138–149; Gl. 3.4; Verwendet in: [M1-L5](30-M01-L05.md) · Zuletzt abgerufen: 2026-11-20
@@ -48,7 +48,7 @@ Die Gruppierung folgt dem Modul der ersten Fundstelle; identische URLs, die in a
 - [BIPM – The International System of Units (SI)](https://www.bipm.org/en/measurement-units) · Fundstelle: The seven SI base units; From scientific definitions to measurements in practice; Verwendet in: [M1-L2](30-M01-L02.md) · Zuletzt abgerufen: 2026-11-20
 - [BIPM – SI Brochure: The International System of Units (SI), 9th ed. (2019), v4.01 (2026)](https://www.bipm.org/en/publications/si-brochure) · Fundstelle: Landingpage; PDF S. 123–124, 129 (PDF-Indizes 12, 13, 18; visuell geprüft); Verwendet in: [M1-L2](30-M01-L02.md) · Zuletzt abgerufen: 2026-11-20
 - [Kodex – Leitlinien zur Sicherung guter wissenschaftlicher Praxis](https://www.dfg.de/de/grundlagen-themen/grundlagen-und-prinzipien-der-foerderung/gwp/kodex) · Fundstelle: Z. 633–642; Verwendet in: [M1-L6](30-M01-L06.md) · Zuletzt abgerufen: 2026-11-20
-- [NIST – TN 1297: 3. Type A Evaluation of Standard Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty) · Fundstelle: § 3, Verweis auf A-5; Verwendet in: [M1-L6](30-M01-L06.md), [M16-L2](30-M16-L02.md), [M16-L3](30-M16-L03.md) · Zuletzt abgerufen: 2026-11-20
+- [NIST – TN 1297: 3. Type A Evaluation of Standard Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty) · Fundstelle: § 3, Verweis auf A-5; Verwendet in: [M1-L6](30-M01-L06.md), [M16-L2](30-M16-L02.md), [M16-L3](30-M16-L03.md) · Zuletzt abgerufen: 2026-11-20 · Zusätzlich verwendet in: [Einführung](10-Introduction.md)
 - [NIST – TN 1297: Appendix A. Law of Propagation of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty) · Fundstelle: A.3–A.4, Gleichungen A-3 bis A-5; Verwendet in: [M1-L6](30-M01-L06.md), [M16-L3](30-M16-L03.md), [M16-L4](30-M16-L04.md), [M16-L5](30-M16-L05.md), [M19-L1](30-M19-L01.md) · Zuletzt abgerufen: 2026-11-20
 
 ## M2 – Bachelor: Mathematische Methoden der Physik {#S3}
@@ -493,3 +493,8 @@ Die Gruppierung folgt dem Modul der ersten Fundstelle; identische URLs, die in a
 - [NIST – Combined Standard Uncertainty, Technical Note 1297](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty) · Fundstelle: TN 1297, Abs. 5.1–5.2: kombinierte Standardunsicherheit, Kovarianzen und Korrekturen; Verwendet in: [M43-L2](30-M43-L02.md), [M43-L4](30-M43-L04.md), [M43-L7](30-M43-L07.md) · Zuletzt abgerufen: 2026-11-21
 
 [Kurseinstieg](20-Overview.md) · [Studienweg](50-Study-Path.md)
+
+## Fachquellen der Einführung {#S45}
+
+- [Buchwald / Fox (eds.) – The Oxford Handbook of the History of Physics (2013)](https://academic.oup.com/edited-volume/38638) · Abstract: Entwicklung der Physik, 17.–20. Jahrhundert · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [LIGO Lab / Caltech – LIGO Detected Gravitational Waves from Black Holes](https://www.ligo.caltech.edu/detection) · Erstnachweis 2015 und Gravitationswellenastronomie · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
